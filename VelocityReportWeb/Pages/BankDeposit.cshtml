@@ -1,0 +1,48 @@
+@page "/bank-deposit"
+@model VelocityReportWeb.Pages.BankDepositModel
+@{
+    ViewData["Title"] = "Bank Deposit Voucher";
+}
+
+<div class="card">
+    <div class="card-body">
+
+        <div class="row g-2 align-items-end mb-3">
+            <div class="col-sm-4">
+                <label for="voucherNo" class="form-label mb-1">Voucher No</label>
+                <input type="text" id="voucherNo" class="form-control form-control-sm"
+                       value="@Model.DefaultVoucherNo" />
+            </div>
+
+            <div class="col-sm-2">
+                <button type="button" id="btnSearch" class="btn btn-sm btn-primary">Search</button>
+            </div>
+
+            <div class="col-sm-2 ms-auto text-end">
+                <div class="dropdown">
+                    <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                        Export
+                    </button>
+                    <div class="dropdown-menu dropdown-menu-end">
+                        <form id="ExportForm" method="post" asp-page-handler="Download" target="_blank">
+                            <input type="hidden" id="exportVoucherNo" name="voucherNo" />
+                            <partial name="_ExportActionButtons" />
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="message"></div>
+
+        <div id="preview" class="border rounded bg-white p-3">
+            <span class="text-muted">Enter a voucher number and press Search.</span>
+        </div>
+
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/bankdeposit.js"></script>
+}

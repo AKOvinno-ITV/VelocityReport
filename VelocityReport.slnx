@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/VelocityReportApi/">
+    <Project Path="VelocityReportApi/VelocityReport.Api/VelocityReport.Api.csproj" />
+    <Project Path="VelocityReportApi/VelocityReport.Application/VelocityReport.Application.csproj" />
+    <Project Path="VelocityReportApi/VelocityReport.Domain/VelocityReport.Domain.csproj" />
+    <Project Path="VelocityReportApi/VelocityReport.Infrastructure/VelocityReport.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="VelocityReportWeb/VelocityReportWeb.csproj" />
+</Solution>
